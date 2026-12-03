@@ -1,6 +1,6 @@
 {
   "source": "annuaire-gratuit.ma",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "note": "Donnees de garde du jour. Coordonnees approximatives (quartier). Telephones a completer depuis la source officielle.",
   "pharmacies": [
     {
@@ -74,7 +74,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Marjane Californie",
+      "nom": "Pharmacie Ain Chock",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -84,7 +84,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Ain Chock",
+      "nom": "Pharmacie Marjane Californie",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -104,7 +104,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Chaoui",
+      "nom": "Pharmacie Omar Bnou ElKhattab",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -114,7 +114,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Omar Bnou ElKhattab",
+      "nom": "Pharmacie Chaoui",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -124,7 +124,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie L 039 Olivier Ghandi",
+      "nom": "Pharmacie Jnane Oulfa",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -134,7 +134,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Jnane Oulfa",
+      "nom": "Pharmacie L 039 Olivier Ghandi",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -144,7 +144,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Nagjir",
+      "nom": "Pharmacie AlAmal",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -154,7 +154,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Al Fatiha",
+      "nom": "Pharmacie Essaada",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -164,7 +164,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Ghizlane",
+      "nom": "Pharmacie Okba Ibn Nafii",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -184,7 +184,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Okba Ibn Nafii",
+      "nom": "Pharmacie Al Fatiha",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -194,7 +194,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie AlAmal",
+      "nom": "Pharmacie Ghizlane",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -204,7 +204,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Essaada",
+      "nom": "Pharmacie Nagjir",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -224,7 +224,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie du Marché Central",
+      "nom": "Pharmacie Nouvelle",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -234,7 +234,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Napoleon",
+      "nom": "Pharmacie Benjdia",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -244,7 +244,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Benjdia",
+      "nom": "Pharmacie Napoleon",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -254,13 +254,83 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Nouvelle",
+      "nom": "Pharmacie du Marché Central",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
       "tel": "",
       "lat": 33.5743,
       "lng": -7.5922,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Azhar",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0173,
+      "lng": -6.844,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Zina",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0185,
+      "lng": -6.8428,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Boucham",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0197,
+      "lng": -6.8416,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Sayarh",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0209,
+      "lng": -6.8404,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Akkari",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0221,
+      "lng": -6.8392,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Assounah",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0233,
+      "lng": -6.844,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie Al Ighata",
+      "ville": "Rabat",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 34.0245,
+      "lng": -6.8428,
       "garde": "jour"
     }
   ]
