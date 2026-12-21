@@ -1,10 +1,10 @@
 {
   "source": "annuaire-gratuit.ma",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "note": "Donnees de garde du jour. Coordonnees approximatives (quartier). Telephones a completer depuis la source officielle.",
   "pharmacies": [
     {
-      "nom": "Pharmacie ElMostakbal",
+      "nom": "Pharmacie Violette",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -14,7 +14,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Majorelle",
+      "nom": "Pharmacie Andalous",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -24,7 +24,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Inès",
+      "nom": "Pharmacie Sassioui Ex Newton",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -34,7 +34,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Raji",
+      "nom": "Pharmacie Jacaranda",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -44,7 +44,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie ElMaaroufi",
+      "nom": "Pharmacie Ghouziel",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -54,7 +54,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie ElBadie",
+      "nom": "Pharmacie Arafat",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -64,7 +64,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Bab AlMaghariba",
+      "nom": "Pharmacie Abrar Laaonate",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -74,7 +74,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Vie",
+      "nom": "Pharmacie Emile Zola",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -84,7 +84,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie El Hamzaoui",
+      "nom": "Pharmacie Derb Elkabir",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -94,7 +94,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Alwahda",
+      "nom": "Pharmacie De L 039 Etoile",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -104,7 +104,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Oumnia",
+      "nom": "Pharmacie derb Tolba",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -114,7 +114,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Derb Sultan",
+      "nom": "Pharmacie Oum Errabii",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -124,7 +124,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Nasma",
+      "nom": "Pharmacie Tam",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -134,7 +134,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Nasri",
+      "nom": "Pharmacie Naïma",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -144,7 +144,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Salaheddine",
+      "nom": "Pharmacie du Caf",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -154,7 +154,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Avenue Naciri",
+      "nom": "Pharmacie Lamia",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -164,7 +164,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Kenza",
+      "nom": "Pharmacie Tissir II",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -174,7 +174,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Ouzineb",
+      "nom": "Pharmacie Alouati",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -184,7 +184,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie des Abattoirs",
+      "nom": "Pharmacie Ibn Sina",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -194,7 +194,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Afak",
+      "nom": "Pharmacie le Projet",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -204,7 +204,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie des Oudayas",
+      "nom": "Pharmacie hay Makam",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -214,7 +214,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Kissariat Aziza",
+      "nom": "Pharmacie ElMorakab Ettakafi",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -224,7 +224,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Centrale Aïn Borja",
+      "nom": "Pharmacie la Villette",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -234,7 +234,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Adil",
+      "nom": "Pharmacie Touati",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -244,7 +244,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie AlWissal",
+      "nom": "Pharmacie Wouroud Essaada",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -254,7 +254,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Annia",
+      "nom": "Pharmacie des Sciences",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -264,7 +264,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Sijilmassa",
+      "nom": "Pharmacie ElMansour",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -274,7 +274,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Lahbabi",
+      "nom": "Pharmacie Faouz",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -284,7 +284,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie El Boussairi",
+      "nom": "Pharmacie Kassadi",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -294,7 +294,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Ghofrane",
+      "nom": "Pharmacie Moubaraka",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -304,7 +304,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie AlOukhoua",
+      "nom": "Pharmacie Mahmoud",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -314,7 +314,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Al Walaâ",
+      "nom": "Pharmacie les Bureaux",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -324,7 +324,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Résidence Al Yakine",
+      "nom": "Pharmacie Jobrani",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -334,7 +334,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Rivièra",
+      "nom": "Pharmacie Fakhir",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -344,7 +344,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Abdelmoumen",
+      "nom": "Pharmacie Ghallef",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -354,7 +354,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Roudani",
+      "nom": "Pharmacie Zerktouni",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -364,7 +364,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Porte D 039 Anfa",
+      "nom": "Pharmacie de la poste",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -374,7 +374,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Aïn Diab",
+      "nom": "Pharmacie Laayoune",
       "ville": "Casablanca",
       "quartier": "",
       "adresse": "",
@@ -384,7 +384,17 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie El Irfane",
+      "nom": "Pharmacie des Mausolées",
+      "ville": "Casablanca",
+      "quartier": "",
+      "adresse": "",
+      "tel": "",
+      "lat": 33.5731,
+      "lng": -7.5886,
+      "garde": "jour"
+    },
+    {
+      "nom": "Pharmacie L 039 Etoile",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -394,7 +404,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie El Amine",
+      "nom": "Pharmacie Karioun",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -404,7 +414,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie De Kebibat",
+      "nom": "Pharmacie Zahra",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -414,7 +424,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Rabat Ville",
+      "nom": "Pharmacie",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -424,7 +434,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Borj",
+      "nom": "Pharmacie Du Bou Regreg",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -434,7 +444,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Loubaris",
+      "nom": "Pharmacie Bekkari",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -444,7 +454,7 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Errahma",
+      "nom": "Pharmacie Mimosas",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
@@ -454,33 +464,13 @@
       "garde": "jour"
     },
     {
-      "nom": "Pharmacie Bouchra Al Oum",
+      "nom": "Pharmacie Hay Bouhlal",
       "ville": "Rabat",
       "quartier": "",
       "adresse": "",
       "tel": "",
       "lat": 34.0173,
       "lng": -6.8416,
-      "garde": "jour"
-    },
-    {
-      "nom": "Pharmacie Ibn Rochd",
-      "ville": "Rabat",
-      "quartier": "",
-      "adresse": "",
-      "tel": "",
-      "lat": 34.0185,
-      "lng": -6.8404,
-      "garde": "jour"
-    },
-    {
-      "nom": "Pharmacie Al Massira",
-      "ville": "Rabat",
-      "quartier": "",
-      "adresse": "",
-      "tel": "",
-      "lat": 34.0197,
-      "lng": -6.8392,
       "garde": "jour"
     }
   ]
